@@ -1,3 +1,4 @@
+* (Przez przypadek zrobiłem ćwiczenie 2 w tym samym repozytorium. Mam nadzieję, że to nie problem.)
 # PGO - Ćwiczenie 1
 To jest repozytorium stworzone na potrzeby ćwiczeń z przedmiotu PGO.
 
