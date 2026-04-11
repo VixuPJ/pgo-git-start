@@ -42,5 +42,26 @@ public class Main {
         System.out.println("Proba zwrotu ksiazki bez wypozyczenia: ");
         czytelnik2.zmniejszLiczbeWypozyczen();
         czytelnik2.wypiszDane();
+
+        // TEST BIBLIOTEKI
+        
+        Biblioteka biblioteka = new Biblioteka(5);
+        Ksiazka ksiazka = new Ksiazka("Wiedźmin", "Andrzej Sapkowski", 350, true);
+        Czytelnik czytelnik = new Czytelnik("Jan", "Kowalski", "KART-001");
+
+        biblioteka.dodajKsiazke(ksiazka);
+        System.out.println("Dostepne ksiazki: ");
+        biblioteka.wypiszDostepneKsiazki();
+
+        System.out.println("Jan wypozycza ksiazke: ");
+        biblioteka.wypozyczKsiazke("Wiedźmin", czytelnik);
+        System.out.println("Sprawdzenie dostepnosci po wypozyczeniu: ");
+        biblioteka.wypiszDostepneKsiazki(); 
+
+        System.out.println("Jan zwraca ksiazke: ");
+        biblioteka.zwrocKsiazke("Wiedźmin", czytelnik);
+        
+        System.out.println("Ponowne sprawdzenie dostepnosci");
+        biblioteka.wypiszDostepneKsiazki();
     }
 }
